@@ -56,11 +56,11 @@
     "lastChange": "2026-11-20T23:04:28.930185+01:00"
   },
   "zh_Hans": {
-    "percent": 0,
+    "percent": 4,
     "total": 1748,
-    "translated": 4,
-    "fuzzy": 1744,
+    "translated": 73,
+    "fuzzy": 1675,
     "readySince": null,
-    "lastChange": "2026-11-24T14:51:33.946085+01:00"
+    "lastChange": "2026-11-29T08:59:01.134061+01:00"
   }
 }
